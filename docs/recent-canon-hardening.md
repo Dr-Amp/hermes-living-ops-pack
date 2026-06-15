@@ -17,6 +17,13 @@ The template now includes two reusable runbooks distilled from later production 
   - keep noisy or risky operations off by default;
   - represent missing Discord/Reddit/community/official-source coverage as explicit `coverage_gap`, not invented confidence.
 
+## Private-sync hardening queued after v0.3.5
+
+- `library-template/wiki/Runbooks/route-card-before-side-effects.md`
+  - a generic tool/model/provider/repo name is not an executable route;
+  - before side effects, record exact target, implementation, payload/diff, cost/quota, rollback, approval and gaps;
+  - external radars and community indexes are sensors only: they can create candidates, not installs, config changes, crons, memory writes or alerts.
+
 ## What stayed private
 
 The source production library contained many domain-specific fronts, paths, agent names, devices, locations, and personal operating details. Those were not copied. The public update only keeps the class-level architecture:
@@ -33,4 +40,5 @@ When adapting the pack to your own environment:
 2. Keep examples fictional.
 3. Start every new research lane with canon preflight.
 4. Treat raw capture as evidence, not memory.
-5. Run `python3 scripts/release_check.py` before sharing.
+5. Require a route card before side effects.
+6. Run `python3 scripts/release_check.py` before sharing.

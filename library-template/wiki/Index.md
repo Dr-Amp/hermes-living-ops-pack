@@ -29,6 +29,7 @@ confidence: high
 - [[Runbooks/library-preflight-routing]]
 - [[Runbooks/librarian-curation-loop]]
 - [[Runbooks/memory-boundaries]]
+- [[Runbooks/route-card-before-side-effects]]
 - [[Runbooks/serious-research-lane]]
 - [[Runbooks/scout-signal-ingest]]
 - [[Runbooks/architect-proposal-gate]]

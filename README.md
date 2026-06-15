@@ -156,6 +156,7 @@ New in `v0.3.5`:
 
 - `library-template/wiki/Runbooks/memory-boundaries.md` — raw capture is evidence, not active memory; use a raw → summary → candidate → gate → canon/discard flow.
 - `library-template/wiki/Runbooks/serious-research-lane.md` — create durable research fronts with PIR, source registry, priority queue, explicit coverage gaps, and approval gates before side effects.
+- `library-template/wiki/Runbooks/route-card-before-side-effects.md` — generic route-card gate: exact target/implementation/payload, cost/quota, rollback and approval before installs, config changes, spending, active-memory writes or external actions.
 
 See `docs/recent-canon-hardening.md` for the public-safe summary.
 
