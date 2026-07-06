@@ -26,14 +26,16 @@ confidence: high
 
 ## Runbooks
 
+- [[Runbooks/architect-proposal-gate]]
+- [[Runbooks/context-compression-pilot]]
 - [[Runbooks/library-preflight-routing]]
 - [[Runbooks/librarian-curation-loop]]
 - [[Runbooks/memory-boundaries]]
-- [[Runbooks/route-card-before-side-effects]]
-- [[Runbooks/serious-research-lane]]
-- [[Runbooks/scout-signal-ingest]]
-- [[Runbooks/architect-proposal-gate]]
 - [[Runbooks/oracle-pattern-notes]]
+- [[Runbooks/remote-dashboard-private-network]]
+- [[Runbooks/route-card-before-side-effects]]
+- [[Runbooks/scout-signal-ingest]]
+- [[Runbooks/serious-research-lane]]
 - [[Runbooks/sync-obsidian-syncthing]]
 
 ## Safety memory
