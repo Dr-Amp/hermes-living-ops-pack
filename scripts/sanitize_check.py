@@ -12,7 +12,7 @@ from pathlib import Path
 
 DEFAULT_SKIP_DIRS = {'.git', '__pycache__', '.pytest_cache', 'node_modules', '.venv', 'venv'}
 DEFAULT_SKIP_SUFFIXES = {'.png', '.jpg', '.jpeg', '.webp', '.gif', '.pdf', '.zip', '.tar', '.gz'}
-DEFAULT_SKIP_FILES = {'.bmo-lab.json'}
+DEFAULT_SKIP_FILES = {'.bmo-lab.json', '.private-sync-state.json', '.private-sync-denylist.txt'}
 BLOCKED_FILENAMES = {
     '.env', '.env.local', '.env.production', '.netrc', 'id_rsa', 'id_ed25519',
     'credentials.json', 'token.json', 'secrets.json', 'cookies.txt',
